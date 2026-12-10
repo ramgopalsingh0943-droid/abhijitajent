@@ -5,7 +5,7 @@
  */
 const LANDING_CONFIG = {
   // 1. Apne Telegram channel ya invite link ko yahan daalein:
-  telegramUrl: "https://t.me/your_channel_username",
+  telegramUrl: "https://t.me/+YOgDKlWVuV5kYzRl",
 
   // 2. Apne Telegram channel ka naam:
   channelName: "Alpha Market Desk",

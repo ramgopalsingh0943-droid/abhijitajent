@@ -8,7 +8,7 @@ const LANDING_CONFIG = {
   telegramUrl: "https://t.me/+YOgDKlWVuV5kYzRl",
 
   // 2. Apne Telegram channel ka naam:
-  channelName: "Alpha Market Desk",
+  channelName: "Official Community Hub",
 
   // 3. Members count jo page par dikhana hai:
   memberCount: "24,800+",

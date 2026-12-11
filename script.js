@@ -13,8 +13,8 @@ const LANDING_CONFIG = {
   // 3. Members count jo page par dikhana hai:
   memberCount: "24,800+",
 
-  // 4. Apna Meta (Facebook) Pixel ID daalein (optional, tracking ke liye):
-  // Example: "123456789012345" (khali chhodne par pixel load nahi hoga)
+  // 4. Optional extra Meta Pixel ID (Pixel 2387422868759233 index.html ke <head> me already added hai):
+  // Duplicate PageView avoid karne ke liye ise khali hi rakhein jab tak koi doosra Pixel na add karna ho.
   metaPixelId: ""
 };
 
